@@ -3,7 +3,37 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="JKM Tours & Travels in Coimbatore — premium, comfortable and reliable local and outstation travel services.">
+        <meta name="description" content="JKM Tours &amp; Travels in Coimbatore — premium cabs, SUVs, Tempo Travellers, Urbania and buses for local, airport and outstation trips. Book on WhatsApp.">
+        <meta name="keywords" content="Coimbatore taxi, Coimbatore cab service, outstation cabs Coimbatore, airport taxi Coimbatore, Tempo Traveller on rent Coimbatore, tours and travels Coimbatore">
+        <meta name="robots" content="index, follow">
+        <meta name="theme-color" content="#102e4a">
+        <link rel="canonical" href="https://YOUR-DOMAIN.com/">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="JKM Tours &amp; Travels">
+        <meta property="og:title" content="JKM Tours &amp; Travels | Travel in Comfort">
+        <meta property="og:description" content="Premium local and outstation car, SUV, Tempo Traveller and bus rentals in Coimbatore.">
+        <meta property="og:url" content="https://YOUR-DOMAIN.com/">
+        <meta property="og:image" content="https://YOUR-DOMAIN.com/images/jkm_tours_travels_logo.jpg">
+        <meta name="twitter:card" content="summary_large_image">
+        <link rel="icon" href="images/jkm_tours_travels_logo.jpg">
+        <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('jkm-theme')==='dark'?'dark':'light')}catch(e){}</script>
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "TravelAgency",
+          "name": "JKM Tours & Travels",
+          "description": "Local, airport and outstation car, SUV, Tempo Traveller, Urbania and bus rentals in Coimbatore.",
+          "url": "https://YOUR-DOMAIN.com/",
+          "image": "https://YOUR-DOMAIN.com/images/jkm_tours_travels_logo.jpg",
+          "areaServed": "Coimbatore",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Coimbatore",
+            "addressRegion": "Tamil Nadu",
+            "addressCountry": "IN"
+          }
+        }
+        </script>
         <title>JKM Tours & Travels | Travel in Comfort</title>
         <link rel="stylesheet" href="css/main.css">
         <script type="text/javascript"
@@ -11,6 +41,7 @@
         </script>
         <script type="text/javascript">
         (function(){
+            if (typeof emailjs === 'undefined') return;
             emailjs.init({
                 publicKey: "dDTOvyyWxQTynQqac",
             });
@@ -34,6 +65,7 @@
                     <a href="#terms">Terms</a>
                     <a href="#pricing">Pricing</a>
                     <a href="#contact">Contact</a>
+                    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">☾</button>
                     <a class="nav-cta" href="#booking">Book a Ride ↗</a>
                 </nav>
             </div>
@@ -57,16 +89,24 @@
                             alt="JKM Tours and Travels — Explore, Experience, Together"
                         >
 
-                        <!-- <div class="car-scene">
-                            <div class="car-emoji" aria-label="Car illustration">🚘</div>
-                            <div class="road"></div>
-
-                            <strong>Your Journey, Our Priority</strong>
-                            <small>Comfort • Safety • Reliability</small>
-                        </div> -->
-
                         <div class="float-tag">
                             ✦ <span>Premium</span> travel experience
+                        </div>
+                    </div>
+                    </div>
+                    <div class="road-scene" aria-hidden="true">
+                        <div class="road-line"></div>
+                        <div class="drive">
+                            <svg viewBox="0 0 220 72" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                <path class="car-beam" d="M210 44 L222 36 L222 56 Z"/>
+                                <path class="car-body" d="M6 50 L6 42 Q6 37 13 36 L42 33 Q54 17 80 16 L128 16 Q152 17 164 32 L198 36 Q214 38 214 48 L214 54 L6 54 Z"/>
+                                <path class="car-glass" d="M56 32 Q64 21 82 21 L100 21 L100 32 Z"/>
+                                <path class="car-glass" d="M106 21 L126 21 Q141 22 152 32 L106 32 Z"/>
+                                <rect x="204" y="41" width="8" height="5" rx="2" fill="#fff3b0"/>
+                                <rect x="6" y="41" width="6" height="5" rx="2" fill="#e5484d"/>
+                                <g><circle class="car-tyre" cx="50" cy="54" r="13"/><g class="spin"><circle class="car-rim" cx="50" cy="54" r="7"/><path d="M50 47V61M43 54H57" stroke="#101820" stroke-width="2"/></g></g>
+                                <g><circle class="car-tyre" cx="166" cy="54" r="13"/><g class="spin"><circle class="car-rim" cx="166" cy="54" r="7"/><path d="M166 47V61M159 54H173" stroke="#101820" stroke-width="2"/></g></g>
+                            </svg>
                         </div>
                     </div>
                 </section>
@@ -152,7 +192,7 @@
                     <div class="cars-grid">
                         <article class="car-card" onclick="openCarFeatures('standard-sedan')">
                             <div class="car-art">
-                                <img src="images/sedan-luxury-vector.jpg" width="100">
+                                <img src="images/dzire.png" alt="Standard sedan — Maruti Dzire" loading="lazy" decoding="async">
                             </div>
                             <div class="car-card-content">
                                 <h3>Standard Sedan</h3>
@@ -161,7 +201,7 @@
                         </article>
                         <article class="car-card" onclick="openCarFeatures('premium-sedan')">
                             <div class="car-art">
-                                <img src="images/sedan-luxury-vector.jpg" width="100">
+                                <img src="images/hondacity.png" alt="Premium sedan — Honda City" loading="lazy" decoding="async">
                             </div>
                             <div class="car-card-content">
                                 <h3>Premium Sedan</h3>
@@ -170,16 +210,16 @@
                         </article>
                         <article class="car-card" onclick="openCarFeatures('luxury-sedan')">
                             <div class="car-art">
-                                <img src="images/sedan-luxury-vector.jpg" width="100">
+                                <img src="images/bmw5series.png" alt="Luxury sedan — BMW 5 Series" loading="lazy" decoding="async">
                             </div>
                             <div class="car-card-content">
-                                <h3>luxury Sedan</h3>
+                                <h3>Luxury Sedan</h3>
                                 <p>Experience luxury travel with elegant interiors, superior comfort, and a premium driving experience.</p>
                             </div>
                         </article>
                         <article class="car-card" onclick="openCarFeatures('standard-SUV')">
                             <div class="car-art">
-                                <img src="images/sedan-luxury-vector.jpg" width="100">
+                                <img src="images/innova.PNG" alt="Standard SUV — Toyota Innova" loading="lazy" decoding="async">
                             </div>
                             <div class="car-card-content">
                                 <h3>Standard SUV</h3>
@@ -188,7 +228,7 @@
                         </article>
                         <article class="car-card" onclick="openCarFeatures('premium-SUV')">
                             <div class="car-art">
-                                <img src="images/sedan-luxury-vector.jpg" width="100">
+                                <img src="images/innovacryta.PNG" alt="Premium SUV — Innova Crysta" loading="lazy" decoding="async">
                             </div>
                             <div class="car-card-content">
                                 <h3>Premium SUV</h3>
@@ -197,7 +237,7 @@
                         </article>
                         <article class="car-card" onclick="openCarFeatures('luxury-SUV')">
                             <div class="car-art">
-                                <img src="images/sedan-luxury-vector.jpg" width="100">
+                                <img src="images/fortuner.png" alt="Luxury SUV — Toyota Fortuner" loading="lazy" decoding="async">
                             </div>
                             <div class="car-card-content">
                                 <h3>Luxury SUV</h3>
@@ -206,7 +246,7 @@
                         </article>
                         <article class="car-card" onclick="openCarFeatures('tempo-traveller')">
                             <div class="car-art">
-                                <img src="images/sedan-luxury-vector.jpg" width="100">
+                                <img src="images/tempo14.png" alt="Tempo Traveller 14+1 seater" loading="lazy" decoding="async">
                             </div>
                             <div class="car-card-content">
                                 <h3>Tempo Traveller</h3>
@@ -215,7 +255,7 @@
                         </article>
                         <article class="car-card" onclick="openCarFeatures('urbania')">
                             <div class="car-art">
-                                <img src="images/sedan-luxury-vector.jpg" width="100">
+                                <img src="images/urbania12.png" alt="Force Urbania 12+1 seater" loading="lazy" decoding="async">
                             </div>
                             <div class="car-card-content">
                                 <h3>Urbania</h3>
@@ -224,7 +264,7 @@
                         </article>
                         <article class="car-card" onclick="openCarFeatures('bus')">
                             <div class="car-art">
-                                <img src="images/sedan-luxury-vector.jpg" width="100">
+                                <img src="images/bus42.png" alt="42 seater luxury coach" loading="lazy" decoding="async">
                             </div>
                             <div class="car-card-content">
                                 <h3>Bus</h3>
@@ -299,7 +339,7 @@
                     <div class="section-head">
                         <span class="kicker">Start planning</span>
                         <h2>Booking Enquiry</h2>
-                        <p>Share your trip details and prepare a booking enquiry. Our contact number can be added here once confirmed.</p>
+                        <p>Share your trip details and send your enquiry by email or WhatsApp. We confirm availability and rates before your trip.</p>
                     </div>
                     <div class="terms-wrap">
                         <form id="bookingForm" class="booking-form">
@@ -354,14 +394,17 @@
                                     <textarea name="notes" rows="3" placeholder="Return date, luggage, stops, or other requests"></textarea>
                                 </label>
                             </div>
-                            <button class="btn" type="submit">Prepare Booking Enquiry ↗</button>
+                            <div class="form-actions">
+                                <button class="btn" type="submit">Prepare Booking Enquiry ↗</button>
+                                <button class="btn wa" id="whatsappBooking" type="button">💬 Book on WhatsApp</button>
+                            </div>
                             <p id="bookingStatus" class="form-note" role="status">Service area: Coimbatore. Own and attached vehicles are available subject to confirmation. Final availability and rates are confirmed during booking.</p>
                             <div id="bookingOutput" hidden>
                                 <label>Your enquiry message
                                     <textarea id="bookingMessage" rows="7" readonly></textarea>
                                 </label>
                                 <button class="btn secondary" id="copyBooking" type="button">Copy Enquiry Text</button>
-                                <p class="form-note">Your enquiry is prepared below. Since the business phone and WhatsApp number have not been provided yet, please copy this message and send it to JKM Tours & Travels once contact details are added.</p>
+                                <p class="form-note">You can copy this message and send it to JKM Tours &amp; Travels, or use the WhatsApp button above.</p>
                             </div>
                         </form>
                     </div>
@@ -372,9 +415,10 @@
                     <div>
                         <h2>Ready for your next journey?</h2>
                         <p>JKM Tours & Travels · Serving Coimbatore · Own and attached cars</p>
-                        <p style="margin-top:8px">Contact and WhatsApp details will be displayed here once provided.</p>
+                        <p id="contactSoon" style="margin-top:8px">Call and WhatsApp details coming soon. Send an enquiry using the booking form.</p>
+                        <div class="contact-details" id="contactDetails" hidden></div>
                     </div>
-                    <a class="btn" href="#booking">Make a Booking Enquiry ↗</a>
+                    <a class="btn" data-wa data-fallback="#booking" href="#booking">💬 Book on WhatsApp</a>
                 </div>
             </section>
         </main>
@@ -386,6 +430,9 @@
                 <span>© <span id="year">2026</span> JKM Tours & Travels. All rights reserved.</span>
             </div>
         </footer>
+        <a class="wa-float" data-wa data-fallback="#booking" href="#booking" aria-label="Book on WhatsApp">💬 <span>WhatsApp</span></a>
+        <script src="js/config.js"></script>
+        <script src="js/site.js"></script>
         <script src="js/main.js"></script>
     </body>
 </html>

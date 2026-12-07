@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN.com/</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html?type=standard-sedan</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html?type=premium-sedan</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html?type=luxury-sedan</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html?type=standard-SUV</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html?type=premium-SUV</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html?type=luxury-SUV</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html?type=tempo-traveller</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html?type=urbania</loc></url>
+  <url><loc>https://YOUR-DOMAIN.com/car-features.html?type=bus</loc></url>
+</urlset>

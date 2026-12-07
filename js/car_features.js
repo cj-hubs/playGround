@@ -1,21 +1,24 @@
-console.log("car features js loaded");
-
 document.addEventListener("DOMContentLoaded", function () {
 
-    const params = new URLSearchParams(window.location.search);
-    const carType = params.get("type");
+    var params = new URLSearchParams(window.location.search);
+    var carType = params.get("type");
 
-    const carSections = document.querySelectorAll(".cars-section");
+    var sections = document.querySelectorAll(".cars-section");
+    var matched = false;
 
-    carSections.forEach(section => {
-
+    sections.forEach(function (section) {
         if (section.dataset.type === carType) {
             section.classList.remove("hidden");
-        }
-        else {
+            matched = true;
+            var heading = section.querySelector("h2");
+            if (heading) document.title = heading.textContent + " | JKM Tours & Travels";
+        } else {
             section.classList.add("hidden");
         }
-
     });
 
+    // No / unknown category in the link: show the whole fleet instead of a blank page
+    if (!matched) {
+        sections.forEach(function (section) { section.classList.remove("hidden"); });
+    }
 });
